@@ -1,0 +1,3 @@
+# Structural Profiler
+
+The MDC Structural Profiler analyzes all of the possible merging configuration, returning the best ones in terms of area, power consumption  and operative frequency. For each of the different possible dataflow sequences, the MDC tool extracts the multi-dataflow graph as described in [Baseline MDC Core](https://github.com/mdc-suite/mdc/wiki/Baseline-MDC-Core). Then, for each possible merging configuration, the MDC Structural Profiler computes an implementation cost, based on back-annotation of  the HDL components library with one value of estimated area and power consumption of each dataflow graph.
