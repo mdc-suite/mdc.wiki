@@ -5,7 +5,7 @@ MDC is meant to address the difficulty of mapping a set of different application
 MDC is meant to address the difficulty of mapping a set of different applications onto a CGR architecture, combining together a set of input dataflow specifications describing the desired system behaviours. MDC is capable of defining the actors that can be shared among the input dataflow specifications and applies a datapath-merging problem-solving algorithm to generate a CGR hardware substrate. MDC is composed of four main components: 
 
 
-* **Baseline MDC Core**: performing dataflow-to-hardware composition, by means of datapath merging techniques. 
+* **[Baseline MDC Core](https://github.com/mdc-suite/mdc/wiki/Baseline-MDC-Core)**: performing dataflow-to-hardware composition, by means of datapath merging techniques. 
 
 * **Structural Profiler**: performing the design space exploration of the implementable multi-functional systems, which can be derived from the input dataflow specifications set, to determine the optimal CGR substrate according to the given input constraints.
 
