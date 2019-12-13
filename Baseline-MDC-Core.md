@@ -2,7 +2,7 @@ The core functionality of MDC tool is in charge of mapping a set of dataflow spe
 
 Each network is formed by the interconnection of actors: abstract representations that implement a specific functionality. A network can consist of atomic or complex actors. An atomic actor is an elementary unit that cannot further decomposed. A complex actor is instead a subnet of actors that, in turn, can be atomic or even complex.
 
-![Datapath Merging](https://sites.unica.it/rpct/files/2014/05/mdc1.png)
+![Datapath Merging](https://sites.unica.it/rpct/files/2014/07/mdc2.png)
 
 The Baseline MDC Core heuristic algorithm identifies the similarities (the common actors) between networks of atomic actors and merges them together in a unique multi-functional network. Input ports, output ports or actors can be shared between different networks if identical (same functionality) and compatible (same ports width). Sharing the common elements is made possible by the insertion of additional dedicated switching actors.  The outputs of the MDC front-end of MDC are:
 
