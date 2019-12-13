@@ -1,4 +1,4 @@
-#The Multi Dataflow Composer Tool
+# The Multi Dataflow Composer Tool
 
 **Reconfigurable systems** represent a good compromise among the flexibility of General Purpose (GP) devices, e.g. the processors of common notebooks, and the high-performance characterizing dedicated hardware systems, e.g. the Application Specific Integrated Circuits (ASICs). Reconfigurable systems are typically dedicated devices capable of modifying their functionality, possibly also at runtime.
 
