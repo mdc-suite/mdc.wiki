@@ -13,3 +13,5 @@ The MDC tool addresses following challanges:
 * **optimally managing resources availability**: MDC tends to optimize computational resources usage to provide, as output of the entire toolchain, a runtime reconfigurable platform where power consumption and area occupation are minimized.
 
 MDC can be successfully employed in those **contexts** where various functionalities have to be efficiently supported at an extremely low technology cost (e.g. area and power budget are limited). That is why the tool is extremely suitable for multimedia application, in particular to provide video and image processing **over portable battery-powered platforms**. The tool can be useful also to assemble bio-medical signal processing wearable or implantable devices.
+
+The Multi-Dataflow Composer Tool was born in the context of the **_RPCT – Reconfigurable Platform Composer Tool_** Project. More info about MDC are available in the [RPCT website](https://sites.unica.it/rpct/).
