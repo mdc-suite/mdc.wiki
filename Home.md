@@ -6,9 +6,10 @@ The **Multi-Dataflow Composer** (**[MDC](https://github.com/mdc-suite/mdc/wiki/M
 
 The MDC tool addresses following challanges:
 
-* mastering design complexity of runtime reconfigurable systems targeting multimedia technologies, such as those for the creation and fruition of audio/video contents:  to this aim, the dataflow formalism is exploited to automate the mapping process of the different software components on the specialized and highly-optimized hardware modules;
+* **mastering design complexity** of runtime reconfigurable systems targeting multimedia technologies, such as those for the creation and fruition of audio/video contents:  to this aim, the dataflow formalism is exploited to automate the mapping process of the different software components on the specialized and highly-optimized hardware modules;
 
-* mastering functional complexity of modern multimedia systems: MDC is able to automatically process the dataflow specifications of the different applications and to provide a multi-functional heterogeneous and flexible specification of the overall requested system behaviours to be implemented, again automatically, over a reconfigurable architecture;
-* optimally managing resources availability: MDC tends to optimize computational resources usage to provide, as output of the entire toolchain, a runtime reconfigurable platform where power consumption and area occupation are minimized.
+* **mastering functional complexity** of modern multimedia systems: MDC is able to automatically process the dataflow specifications of the different applications and to provide a multi-functional heterogeneous and flexible specification of the overall requested system behaviours to be implemented, again automatically, over a reconfigurable architecture;
+
+* **optimally managing resources availability**: MDC tends to optimize computational resources usage to provide, as output of the entire toolchain, a runtime reconfigurable platform where power consumption and area occupation are minimized.
 
 MDC can be successfully employed in those **contexts** where various functionalities have to be efficiently supported at an extremely low technology cost (e.g. area and power budget are limited). That is why the tool is extremely suitable for multimedia application, in particular to provide video and image processing **over portable battery-powered platforms**. The tool can be useful also to assemble bio-medical signal processing wearable or implantable devices.
