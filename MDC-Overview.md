@@ -7,8 +7,8 @@ MDC is meant to address the difficulty of mapping a set of different application
 
 * **[Baseline MDC Core](https://github.com/mdc-suite/mdc/wiki/Baseline-MDC-Core)**: performing dataflow-to-hardware composition, by means of datapath merging techniques. 
 
-* **Structural Profiler**: performing the design space exploration of the implementable multi-functional systems, which can be derived from the input dataflow specifications set, to determine the optimal CGR substrate according to the given input constraints.
+* **[Structural Profiler](https://github.com/mdc-suite/mdc/wiki/Structural-Profiler)**: performing the design space exploration of the implementable multi-functional systems, which can be derived from the input dataflow specifications set, to determine the optimal CGR substrate according to the given input constraints.
 
-* **Dynamic Power Manager**: performing, at the dataflow level, the logic partitioning of the substrate to implement at the hardware level a clock gating or power gating strategy, and system modelling.
+* **[Dynamic Power Manager](https://github.com/mdc-suite/mdc/wiki/Dynamic-Power-Manager)**: performing, at the dataflow level, the logic partitioning of the substrate to implement at the hardware level a clock gating or power gating strategy, and system modelling.
 
-* **Coprocessor Generator**: performing the complete dataflow-to-hardware customization of a Xilinx compliant multi-functional accelerator. Starting from the input dataflow specifications set, the customized accelerator can be either loosely coupled or tightly coupled to the main processor, according to the design needs, and also its drivers are derived.
+* **[Coprocessor Generator](https://github.com/mdc-suite/mdc/wiki/Coprocessor-Generator)**: performing the complete dataflow-to-hardware customization of a Xilinx compliant multi-functional accelerator. Starting from the input dataflow specifications set, the customized accelerator can be either loosely coupled or tightly coupled to the main processor, according to the design needs, and also its drivers are derived.
