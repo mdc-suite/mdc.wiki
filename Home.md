@@ -14,4 +14,4 @@ The MDC tool addresses following challanges:
 
 MDC can be successfully employed in those **contexts** where various functionalities have to be efficiently supported at an extremely low technology cost (e.g. area and power budget are limited). That is why the tool is extremely suitable for multimedia application, in particular to provide video and image processing **over portable battery-powered platforms**. The tool can be useful also to assemble bio-medical signal processing wearable or implantable devices.
 
-The Multi-Dataflow Composer Tool was born in the context of the **_RPCT – Reconfigurable Platform Composer Tool_** Project. More info about MDC are available in the [RPCT website](https://sites.unica.it/rpct/).
+The Multi-Dataflow Composer Tool was born in the context of the **_RPCT – Reconfigurable Platform Composer Tool_** Project. More info about MDC are available in the [RPCT website](https://sites.unica.it/rpct/) and in the [IDEA Lab Youtube Channel](https://www.youtube.com/playlist?list=PLql1YxTzHalZztJPu7wn0uzAYbr81QTpH).
