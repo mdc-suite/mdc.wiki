@@ -1,5 +1,16 @@
-The research activities of the group are summarized in the following links:
+The research activities of the group are associated to the following topics:
+* Cyber-Physical Systems (CPS)
+* Coarse-grained reconfigurable systems
+* Code generation tools
+* Design automation for advanced reconfigurable systems
+* Approximate computing
+* Energy-aware computing
+* Real-time on-board processing
+* Companion computers
 
+Regarding the applications, our research interests are linked to (but not limited to) biomedical, precision agriculture, automotive and CPS.
+
+This information and the role of each member of the research group are explained more in detail in the following links:
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
 * [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
   * [Francesca Palumbo](https://github.com/mdc-suite/mdc/wiki/Active-Members#francesca-palumbo)
