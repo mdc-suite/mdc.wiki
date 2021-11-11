@@ -1,10 +1,10 @@
 # [HOME](https://github.com/mdc-suite/mdc/wiki)
 
 ## [MDC Overview](https://github.com/mdc-suite/mdc/wiki/MDC-Overview)
-### [Baseline MDC Core](https://github.com/mdc-suite/mdc/wiki/Baseline-MDC-Core) 
-### [Structural Profiler](https://github.com/mdc-suite/mdc/wiki/Structural-Profiler)
-### [Dynamic Power Manager](https://github.com/mdc-suite/mdc/wiki/Dynamic-Power-Manager)
-### [Coprocessor Generator](https://github.com/mdc-suite/mdc/wiki/Coprocessor-Generator)
+* [Baseline MDC Core](https://github.com/mdc-suite/mdc/wiki/Baseline-MDC-Core) 
+* [Structural Profiler](https://github.com/mdc-suite/mdc/wiki/Structural-Profiler)
+* [Dynamic Power Manager](https://github.com/mdc-suite/mdc/wiki/Dynamic-Power-Manager)
+* [Coprocessor Generator](https://github.com/mdc-suite/mdc/wiki/Coprocessor-Generator)
 
 ## [MDC Tutorial](https://github.com/mdc-suite/mdc/wiki/MDC-Tutorial)
 
