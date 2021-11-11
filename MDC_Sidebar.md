@@ -9,3 +9,5 @@
 [MDC Tutorial](https://github.com/mdc-suite/mdc/wiki/MDC-Tutorial)
 
 [MDC Contributors](https://github.com/mdc-suite/mdc/wiki/MDC-Contributors)
+
+[Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
