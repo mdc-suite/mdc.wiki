@@ -12,4 +12,6 @@
 
 ## Research activities 
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
-* [MDC Contributors](https://github.com/mdc-suite/mdc/wiki/MDC-Contributors)
+* [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
+
+### [MDC Contributors](https://github.com/mdc-suite/mdc/wiki/MDC-Contributors)
