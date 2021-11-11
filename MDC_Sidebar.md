@@ -10,7 +10,7 @@
 ## Training
 * [MDC Tutorial](https://github.com/mdc-suite/mdc/wiki/MDC-Tutorial)
 
-## Research activities 
+## [Research activities](https://github.com/mdc-suite/mdc/wiki/Research-Activities)
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
 * [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
   * [Francesca Palumbo](https://github.com/mdc-suite/mdc/wiki/Active-Members#francesca-palumbo)
