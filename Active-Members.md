@@ -1,0 +1,3 @@
+# Francesca Palumbo
+
+She is currently an Associate Professor at the University of Sassari. She received her summa cum laude "Laurea Degree" in Electronic Engineering in 2005 at the University of Cagliari, then attended the Master Advanced in Embedded System Design in 2006 at the Advanced Learning and Research Institute of the University of Lugano before starting her Ph.D. in Electronic and Computer Engineering at the University of Cagliari. Her research focus is related to reconfigurable systems and to code generation tools and design automation strategies for advanced reconfigurable hardware architectures
