@@ -12,6 +12,7 @@ Regarding the applications, our research interests are linked to (but not limite
 
 This information and the role of each member of the research group are explained more in detail in the following links:
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
+* [Publications](https://github.com/mdc-suite/mdc/wiki/Publications)
 * [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
   * [Francesca Palumbo](https://github.com/mdc-suite/mdc/wiki/Active-Members#francesca-palumbo)
   * [Raquel Lazcano](https://github.com/mdc-suite/mdc/wiki/Active-Members#raquel-lazcano)
