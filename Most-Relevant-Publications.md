@@ -1,3 +1,5 @@
+In this page, the most relevant publications are listed. In this list, work related to CPS, adaptation, hardware reconfiguration, approximate computing and swarm intelligence can be found. For a complete list of publications, please, go to [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members) and you will find links to their public profiles where a complete list is provided.
+
 * The Multi-Dataflow Composer tool: An open-source tool suite for optimized coarse-grain reconfigurable hardware accelerators and platform design - Sau, C., Fanni, T., Rubattu, C., Raffo, L., Palumbo, F. - Microprocessors and Microsystems, Volume 80, Article number 103326, 2021, DOI: [10.1016/j.micpro.2020.103326](https://doi.org/10.1016/j.micpro.2020.103326)
 
 * Hardware/Software self-adaptation in CPS: The CERBERO project approach - Palumbo F.,Fanni T.,Sau C.,Rodriguez A.,Madronal D.,Desnos K.,Morvan A.,Pelcat M.,Rubattu C.,Lazcano R.,Raffo L.,de la Torre E. - 19th International Conference on Embedded Computer Systems: Architectures, Modeling, and Simulation, 2019, DOI: [10.1007/978-3-030-27562-4_30](http://dx.doi.org/10.1007/978-3-030-27562-4_30)
