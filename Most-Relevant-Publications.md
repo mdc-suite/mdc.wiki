@@ -1,0 +1,7 @@
+* Challenging the Best HEVC Fractional Pixel FPGA Interpolators With Reconfigurable and Multifrequency Approximate Computing - Sau C.,Palumbo F.,Pelcat M.,Heulot J.,Nogues E.,Menard D.,Meloni P.,Raffo L. - IEEE Embedded Systems Letters, Volume 9, Issue 3, September 2017, Article number 7932478, DOI: [10.1109/LES.2017.2703585](http://dx.doi.org/10.1109/LES.2017.2703585)
+
+* Run-time performance monitoring of heterogeneous Hw/Sw platforms using PAPI - Fanni T.,Madroñal D.,Rubattu C.,Sau C.,Palumbo F.,Juarez E.,Pelcat M.,Sanz C.,Raffo L. - 6th International Workshop on FPGAs for Software Programmers, FSP 2019, co-located FPL 2019 DOI: 978-3-8007-5045-0(http://dx.doi.org/978-3-8007-5045-0)
+
+* Hardware/Software self-adaptation in CPS: The CERBERO project approach - Palumbo F.,Fanni T.,Sau C.,Rodriguez A.,Madronal D.,Desnos K.,Morvan A.,Pelcat M.,Rubattu C.,Lazcano R.,Raffo L.,de la Torre E. - 19th International Conference on Embedded Computer Systems: Architectures, Modeling, and Simulation, DOI: 10.1007/978-3-030-27562-4_30(http://dx.doi.org/10.1007/978-3-030-27562-4_30)
+
+* An FPGA platform for real-time simulation of spiking neuronal networks - Pani D., Meloni P., Tuveri G., Palumbo F., Massobrio P., Raffo L. - Frontiers in Neuroscience, Volume 1128, 2017 nº 90, DOI: 10.3389/fnins.2017.00090(http://dx.doi.org/10.3389/fnins.2017.00090)
