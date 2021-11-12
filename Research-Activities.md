@@ -1,4 +1,4 @@
-The research activities of the group are associated to the following topics:
+The research activities of the group are mainly linked to the following topics:
 * Cyber-Physical Systems (CPS)
 * Coarse-grained reconfigurable systems
 * Code generation tools
@@ -8,9 +8,13 @@ The research activities of the group are associated to the following topics:
 * Real-time on-board processing
 * Companion computers
 
-Regarding the applications, our research interests are linked to (but not limited to) biomedical, precision agriculture, automotive and CPS.
+Regarding the applications, our research interests are linked to (but not limited to):
+* Biomedical
+* Precision agriculture
+* Automotive 
+* CPS
 
-This information and the role of each member of the research group are explained more in detail in the following links:
+This information and the role of each member of the research group are detailed in the following links:
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
 * [Publications](https://github.com/mdc-suite/mdc/wiki/Publications)
 * [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
