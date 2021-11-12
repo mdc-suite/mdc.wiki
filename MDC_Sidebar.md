@@ -12,6 +12,7 @@
 
 ## [Research activities](https://github.com/mdc-suite/mdc/wiki/Research-Activities)
 * [Participation in Projects](https://github.com/mdc-suite/mdc/wiki/Participation-in-Projects)
+* [Publications](https://github.com/mdc-suite/mdc/wiki/Publications)
 * [Active Members](https://github.com/mdc-suite/mdc/wiki/Active-Members)
   * [Francesca Palumbo](https://github.com/mdc-suite/mdc/wiki/Active-Members#francesca-palumbo)
   * [Raquel Lazcano](https://github.com/mdc-suite/mdc/wiki/Active-Members#raquel-lazcano)
