@@ -1,3 +1,5 @@
+* The Multi-Dataflow Composer tool: An open-source tool suite for optimized coarse-grain reconfigurable hardware accelerators and platform design - Sau, C., Fanni, T., Rubattu, C., Raffo, L., Palumbo, F. - Microprocessors and Microsystems, Volume 80, Article number 103326, DOI: [10.1016/j.micpro.2020.103326](https://doi.org/10.1016/j.micpro.2020.103326)
+
 * Challenging the Best HEVC Fractional Pixel FPGA Interpolators With Reconfigurable and Multifrequency Approximate Computing - Sau C.,Palumbo F.,Pelcat M.,Heulot J.,Nogues E.,Menard D.,Meloni P.,Raffo L. - IEEE Embedded Systems Letters, Volume 9, Issue 3, September 2017, Article number 7932478, DOI: [10.1109/LES.2017.2703585](http://dx.doi.org/10.1109/LES.2017.2703585)
 
 * Run-time performance monitoring of heterogeneous Hw/Sw platforms using PAPI - Fanni T.,Madroñal D.,Rubattu C.,Sau C.,Palumbo F.,Juarez E.,Pelcat M.,Sanz C.,Raffo L. - 6th International Workshop on FPGAs for Software Programmers, FSP 2019, co-located FPL 2019. [https://arxiv.org/abs/2103.01195](https://arxiv.org/abs/2103.01195)
