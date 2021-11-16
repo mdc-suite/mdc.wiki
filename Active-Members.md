@@ -1,5 +1,5 @@
-# Francesca Palumbo
-![](https://github.com/mdc-suite/mdc-suite.github.io/blob/master/assets/images/fpalumbo.jpeg)
+# Francesca Palumbo 
+<img src="https://github.com/mdc-suite/mdc-suite.github.io/blob/master/assets/images/fpalumbo.jpeg" width="120">
 
 She is currently an Associate Professor at the University of Sassari. She received her summa cum laude "Laurea Degree" in Electronic Engineering in 2005 at the University of Cagliari, then attended the Master Advanced in Embedded System Design in 2006 at the Advanced Learning and Research Institute of the University of Lugano before starting her Ph.D. in Electronic and Computer Engineering at the University of Cagliari. 
 ### Research interests
@@ -14,6 +14,7 @@ She is currently an Associate Professor at the University of Sassari. She receiv
 * [LinkdIn](https://it.linkedin.com/in/fpalumbo80)
 
 # Raquel Lazcano
+<img src="https://github.com/mdc-suite/mdc-suite.github.io/blob/master/assets/images/rlazcano.jpg" width="120">
 
 She is currently a postdoctoral researcher at the University of Sassari. She received her PhD (cum laude) at Universidad Politécnica de Madrid in 2020, defending the thesis entitled "Automatic Runtime Performance Optimization Methodology Applied to Dataflow-based Hyperspectral Imaging Cancer Detection Algorithms". 
 ### Research interests
@@ -27,6 +28,7 @@ She is currently a postdoctoral researcher at the University of Sassari. She rec
 * [LinkdIn](https://es.linkedin.com/in/raquel-lazcano-450989aa)
 
 # Daniel Madroñal
+<img src="https://github.com/mdc-suite/mdc-suite.github.io/blob/master/assets/images/dmadronal.jfif" width="120">
 
 He is currently a postdoctoral researcher at the University of Sassari. He received his PhD (cum laude) at Universidad Politécnica de Madrid in 2020, defending the thesis entitled "Energy Consumption Reduction on High Performance Embedded Systems for Hyperspectral Imaging Cancer Detection". 
 ### Research interests
